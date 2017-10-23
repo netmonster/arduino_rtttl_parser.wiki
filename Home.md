@@ -4,7 +4,7 @@ RTTTL (Ring Tone Text Transfert Language) is a language intended to save monopho
 It was developen by Nokia to transfert ringtones to mobile phones.
 
 The following library is intended to help parsing and playing a RTTTL script using an arduino device.
-The library is intended to be used as background playing tool in order to integrate it with other application tasks using <protothreading,https://en.wikipedia.org/wiki/Protothread>
+The library is intended to be used as background playing tool in order to integrate it with other application tasks using <a title="protothreading" href="ttps://en.wikipedia.org/wiki/Protothread">protothreading</a>
 
 ## RTTTL description
 The RTTTL format is a string divided into three sections: name, default value, and data.
